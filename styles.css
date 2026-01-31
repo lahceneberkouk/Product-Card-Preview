@@ -1,0 +1,139 @@
+@font-face {
+    font-family: 'montserrat-medium';
+    src: url('./Fonts/Montserrat/Montserrat-Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'montserrat-bold';
+    src: url('./Fonts/Montserrat/Montserrat-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'fraunces-bold';
+    src: url('./Fonts/Fraunces/Fraunces_72pt-Bold.ttf') format('truetype');
+}
+
+.bckg {
+    background-color: #F2EAE2;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Card {
+    display: flex;
+    flex-direction: column; 
+    background-color: #FFFFFF;
+    border-radius: 12px 12px 12px 12px;           
+    overflow: hidden;
+    max-width: 350px;
+    max-height: 750px;
+}
+
+.content1 {
+    padding: 24px;
+}
+
+picture img {
+    display: block;
+    width: 100%;
+}
+
+.prod-title {  
+    font-family: 'montserrat-medium';
+    font-size: 13px;
+    line-height: 120%;
+    letter-spacing: 5px;
+    color: #6C7289;
+}
+
+.prod-name {
+    font-family: 'fraunces-bold';
+    font-size: 32px;
+    line-height: 100%;
+    color: #1C232B;
+    margin-bottom: 0px;
+}
+
+.prod-desc {
+    font-family: 'montserrat-medium';
+    font-size: 15px;
+    line-height: 160%;
+    color: #6C7289;
+    margin-bottom: -15px;
+}
+
+.price-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: -15px;
+}
+
+.discounted-price {
+    font-family: 'fraunces-bold';
+    font-size: 32px;
+    line-height: 100%;
+    color: #3D8168;
+}
+
+.original-price {
+    font-family: 'montserrat-medium';
+    font-size: 15px;
+    line-height: 160%;
+    color: #6C7289;
+    text-decoration: line-through;
+}
+
+.btn-cart{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    color: #FFFFFF;
+    background-color: #3D8168;
+    border-radius: 7px;
+    width: 286px;
+    height: 50px;
+    border: none;
+    font-family: 'montserrat-bold';
+    cursor: pointer;
+}
+.btn-cart:active {
+    background-color: #1A4032;
+}
+
+
+@media (min-width: 1440px) {
+    .Card {
+        flex-direction: row;
+        border-radius: 0px;
+        max-width: 600px;
+        max-height: none;
+        align-items: stretch;
+    }
+
+    .picture1, .content1 {
+        flex: 1 1 50%;
+        min-width: 0;
+    }
+
+    picture img {
+        border-radius: 0px;
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+
+
+    .prod-name {
+        font-size: 40px;
+    }
+
+    .btn-cart:hover {
+        background-color: #1A4032;
+    }
+}
